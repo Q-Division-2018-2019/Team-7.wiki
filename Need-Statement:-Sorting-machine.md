@@ -62,6 +62,13 @@ Priority among various objectives using Pair-wise comparision chart (PCC)
 | Sorting             |       1      |     0     |   ****  |    1    |       1      |    3    | 
 | Compact             |       0      |     0     |    0    |  ****   |       0      |    0    |
 | Fast working        |       1      |     0     |    0    |    1    |     ****     |    2    |
+
+### Rank of objectives in order of decreasing value of priorities
+1. Automatic
+1. Sorting 
+1. Fast working
+1. Cost efficient 
+1. Compact
  
 
 
