@@ -44,6 +44,25 @@
 |Based on the weight so that it can be used efficiently|The weight of the machine shouldn't cross 2 kgs and should be light enough to be portable|
 | Based on the features of the system or machine     | The machine must have unique mechanism to sort the marbles or skillets based on their colour and size|
 |Based on the sorting of objects in a particular time|The machine should sort 3 to 5 objects and efficiently in a given duration|  
-                 
+## List of objectives
+1. Cost efficient
+1. Automatic
+1. Sorting
+1. Compact
+1. Fast working
+
+## 1.2 Priritize the identified design objectives
+
+Priority among various objectives using Pair-wise comparision chart (PCC)
+
+|      Objectives     |Cost efficient| Automatic | Sorting | Compact | Fast working | Preview |
+|---------------------|--------------|-----------|---------|---------|--------------|---------|
+| Cost efficient      |    ****      |     0     |    0    |    1    |       0      |    1    |
+| Automatic           |       1      |    ****   |    1    |    1    |       1      |    3    |
+| Sorting             |       1      |     0     |   ****  |    1    |       1      |    2    | 
+| Compact             |       0      |     0     |    0    |  ****   |       0      |    0    |
+| Fast working        |       1      |     0     |    0    |    1    |     ****     |    2    |
+ 
+
 
                                          
