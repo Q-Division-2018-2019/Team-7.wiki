@@ -80,9 +80,9 @@ To design a sorting machine which is automatic in function and sorts efficiently
 
 ## Establish functions 1.3
 
-Should sort the items accurately.
-Must signal or display after completion.
-Must run through DC source.
+1. Should sort the items accurately.
+2. Must signal or display after completion.
+3. Must run through DC source.
 
 ## problem definition version 1.3
 
