@@ -58,8 +58,8 @@ Priority among various objectives using Pair-wise comparision chart (PCC)
 |      Objectives     |Cost efficient| Automatic | Sorting | Compact | Fast working | Preview |
 |---------------------|--------------|-----------|---------|---------|--------------|---------|
 | Cost efficient      |    ****      |     0     |    0    |    1    |       0      |    1    |
-| Automatic           |       1      |    ****   |    1    |    1    |       1      |    3    |
-| Sorting             |       1      |     0     |   ****  |    1    |       1      |    2    | 
+| Automatic           |       1      |    ****   |    1    |    1    |       1      |    4    |
+| Sorting             |       1      |     0     |   ****  |    1    |       1      |    3    | 
 | Compact             |       0      |     0     |    0    |  ****   |       0      |    0    |
 | Fast working        |       1      |     0     |    0    |    1    |     ****     |    2    |
  
