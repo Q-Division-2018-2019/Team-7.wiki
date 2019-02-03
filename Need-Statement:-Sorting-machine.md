@@ -13,4 +13,29 @@
 |                                                     |                               |                           
 |2.	What features can be installed?               |                               |
 |                                                     |                               |
-|                                                     |                               |      
+|                                                     |                               |    
+|3.	How many objects can be sorted within 5 minutes(approximately)?|              |                                                       |                                                     |                               |
+|
+|4.How much can it cost for building the sorting machine? |                           |   
+|                                                     |                               |
+|                                                     |                               |
+|5.	What can be the size of the sorting machine?  |                               |
+|                                                     |                               |
+|                                                     |                               |
+|6.	What is the approximate weight of the  machine?|                              |
+|                                                     |                               |       
+|                                                     |                               |
+|7.	Based on what feature, sorting is done?       |                               |
+|                                                     |                               |
+|                                                     |                               |
+8.	Will there be an indication when sorting is done?|                            |
+|                                                     |                               |
+|                                                     |                               |
+9.	Will machine be made to  run on battery?      |                               |
+|                                                     |                               |
+|                                                     |                               |
+|                                                     |                               |
+|                                                     |                               |
+|                                                     |                               |
+
+                                         
