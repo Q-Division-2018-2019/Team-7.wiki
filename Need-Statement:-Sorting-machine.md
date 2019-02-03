@@ -69,6 +69,12 @@ Priority among various objectives using Pair-wise comparision chart (PCC)
 1. Fast working
 1. Cost efficient 
 1. Compact
+
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
+
+### Problem definition version
+
+To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.
  
 
 
