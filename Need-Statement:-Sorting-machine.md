@@ -56,10 +56,10 @@ Sorting is done based on colours,and also on size or shape.|                    
 
 ## Rank of objectives in order of decreasing value of priorities
 1. Automatic
-1. Sorting 
-1. Fast working
-1. Cost efficient 
-1. Compact
+2. Sorting 
+3. Fast working
+4. Cost efficient 
+5. Compact
 
 ### Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
 
@@ -69,14 +69,26 @@ To design a sorting machine which is automatic in function and sorts efficiently
 
 ## 1.3 Identify constraints:
 1. Cost shouldn't exceed Rs.5000.
-1. Dimensions such as length should be less than     feet, width should be less than    feet and height should be less than  feet
-1. Weight should be around 2 kg.
-1. Should sort at least 3 colours of objects.
-1. Should sort at least 3 to 5 objects within 5 minutes.
+2. Dimensions such as length should be less than     feet, width should be less than    feet and height should be less than  feet
+3. Weight should be around 2 kg.
+4. Should sort at least 3 colors of objects.
+5. Should sort at least 3 to 5 objects/items within 5 minutes.
 
 ## _Problem definition version 1.2_
 
-To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.Cost of the machine shouldn't exceed Rs.5000 and its dimensions such as length should be less than     feet, width should be less than    feet and height should be less than  feet.It should Weigh around 2 kg.And the machine should sort at least 3 colours of 3 to 5 objects within 5 minutes.
+To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.Cost of the machine shouldn't exceed Rs.5000 and its dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.It should Weigh around 2 kg.And the machine should sort at least 3 colors of 3 to 5 objects within 5 minutes.
+
+## Establish functions 1.3
+
+Should sort the items accurately.
+Must signal or display after completion.
+Must run through DC source.
+
+## problem definition version 1.3
+
+To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.Cost of the machine shouldn't exceed Rs.5000 and its dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.It should Weigh around 2 kg.And the machine should sort at least 3 colors of 3 to 5 objects within 5 minutes.the machine should sort the given objects and items perfectly and accurately, it must signal or display after the completion of the process or sorting and the machine must run on a DC source. 
+
+
 
 
 
