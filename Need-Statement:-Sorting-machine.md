@@ -80,9 +80,11 @@ To design a sorting machine which is automatic in function and sorts efficiently
 
 ## Establish functions 1.3
 
-1. Should sort the items accurately.
-2. Must signal or display after completion.
-3. Must run through DC source.
+1. Should sort the items accurately based on difference.
+2. Transfer of marble or skillet or item from one place to another 
+3. sensors should sense the color or size based on difference.
+4. Must signal or display after completion.
+5. Must run through DC source.
 
 ## problem definition version 1.3
 
