@@ -69,11 +69,14 @@
 To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.
 
 ## 1.3 Identify constraints:
-1. Cost shouldn't exceed Rs.5000.
-2. Dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.
-3. Weight should be around 2 kg.
-4. Should sort at least 3 colors of objects.
-5. Should sort at least 3 to 5 objects/items within 1 minutes.
+
+1. Weight of the marble or skillet or object should be very less compared to that of machine , which can be within 50 grams.
+3. Dimensions of the marbles should be less , approximately length<4 cm , width<4 cm, height<4 cm . 
+3. Dimensions of the machine as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.
+4. Weight of the machine should be around 2 kg.
+5. Should sort at least 3 colors of objects.
+6. Should sort at least 3 to 5 objects/items within 1 minute.
+7. 
 
 ## _Problem definition version 1.2_
 
