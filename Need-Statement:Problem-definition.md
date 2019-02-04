@@ -66,33 +66,33 @@
 
 ## _Problem definition version 1.1_
 
-To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.
-
+To design a automatic sorting machine, which works fast and the machine must be affordable for small scale usage and which is compact in size.
+ 
 ## 1.3 Identify constraints:
 
 1. Weight of the marble or skillet or object should be very less compared to that of machine , which can be within 50 grams.
-3. Dimensions of the marbles should be less , approximately length<4 cm , width<4 cm, height<4 cm . 
+2. Dimensions of the marbles should be less , approximately length<4 cm , width<4 cm, height<4 cm . 
 3. Dimensions of the machine as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.
 4. Weight of the machine should be around 2 kg.
 5. Should sort at least 3 colors of objects.
-6. Should sort at least 3 to 5 objects/items within 1 minute.
-7. 
+6. Should sort at least 3 to 5 objects/items within 1 minute. 
+7. The objects given to sort must be limited in number , like 20-30 objects.
 
 ## _Problem definition version 1.2_
 
-To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.Cost of the machine shouldn't exceed Rs.5000 and its dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.It should Weigh around 2 kg.And the machine should sort at least 3 colors of 3 to 5 objects within 1 minutes.
+To design a automatic sorting machine, which works fast and the machine must be affordable for small scale usage and which is compact in size.The weight of the marble given to sort must be very less compared to the machine which can be within 50 grams, dimensions of the marble should have approximate length less than 4 cms, width less than 4 cms, height less than 4 cms,the dimensions of the sorting machine must me approximately 100.100.50 cm^3,the weight of the machine should be around 2 kgs and the machine must sort at least 3 different colors and it should sort 3 to 5 objects within 1 minute and there must be a limited supply of objects given to sort within the range of 20-30.
 
 ## Establish functions 1.3
 
-1. Should sort the items accurately based on difference.
-2. Transfer of marble or skillet or item from one place to another 
-3. sensors should sense the color or size based on difference.
-4. Must signal or display after completion.
-5. Must run through DC source.
+1. The machine should sort the items/objects.
+2. Transfer of marble or skillet or item from one place to another.
+3. The sensors or other electronic components must sense the color or size based on the object.
+4. To store the sorted objects in their respective boxes. 
+5. Must signal or display after completion.
 
 ## problem definition version 1.3
 
-To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.Cost of the machine shouldn't exceed Rs.5000 and its dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.It should Weigh around 2 kg.And the machine should sort at least 3 colors of 3 to 5 objects within 1 minutes.The machine should sort the given objects and items perfectly and accurately,it must transfer the marbles from one place to another,the sensors should sense the colors and sizes accurately, it must signal or display after the completion of the process or sorting and the machine must run on a DC source. 
+To design a automatic sorting machine, which works fast and the machine must be affordable for small scale usage and which is compact in size.The weight of the marble given to sort must be very less compared to the machine which can be within 50 grams, dimensions of the marble should have approximate length less than 4 cms, width less than 4 cms, height less than 4 cms,the dimensions of the sorting machine must me approximately 100.100.50 cm^3,the weight of the machine should be around 2 kgs and the machine must sort at least 3 different colors and it should sort 3 to 5 objects within 1 minute and there must be a limited supply of objects given to sort within the range of 20-30.The machine should be able to sort the objects,must be able to transfer the objects from one place to the another and the sensors or other electronic components must sense or detect the color or size based on the object,and the machine needs to store the sorted objects in their respective boxes and at last it must signal or display after completion of sorting process.
 
 
 
