@@ -9,25 +9,25 @@
 |            Questions such as                        |This question helps designer to|
 |-----------------------------------------------------|-------------------------------|
 |1.How will the sorting machine be helpful? 
- This machine is used in differentiating shuffled objects in the industries which helps in further processing of the product.|               |                                                         
+**->** This machine is used in differentiating shuffled objects in the industries which helps in further processing of the product.|               |                                                         
 |2.What others features can be installed?  
-Other features like displaying and buzzer beeping once the sorting is done.This makes the machine more user friendly.| Identify clients' objectives              |   
+**->** Other features like displaying and buzzer beeping once the sorting is done.This makes the machine more user friendly.| Identify clients' objectives              |   
 |3.How many objects can be sorted within 1 minutes? 
- The machine can sort approximately 3 to 5 objects within 1  minutes.|              |                                                                     
+**->** The machine can sort approximately 3 to 5 objects within 1  minutes.|              |                                                                     
 |4.How much can it cost for building the sorting machine?  
-The machine can cost approximately about Rs.5000.|                              |                          
+**->** The machine can cost approximately about Rs.5000.|                              |                          
 |5.What can be the size of the sorting machine?  
-The machine must be compact in size having approximate dimensions 100.100.50 cm^3.|      Identify constraints                         |
+**->** The machine must be compact in size having approximate dimensions 100.100.50 cm^3.|      Identify constraints                         |
 |6.What is the approximate weight of the  machine? 
-The machine shouldn't cross the weight of 2 kg for its easy handling. |         |                              
+**->** The machine shouldn't cross the weight of 2 kg for its easy handling. |         |                              
 |7.Based on what feature, sorting is done?  
-Sorting is done based on colours,and also on size or shape.|                    | 
+**->** Sorting is done based on colours,and also on size or shape.|                    | 
 |8.Will there be an indication when sorting is done?
-   Yes.There will be an beep indication and also the display of sorted object. |  Identify functions                   |
+**->** Yes.There will be an beep indication and also the display of sorted object. |  Identify functions                   |
 |9.Will machine be made to run on battery? 
-   Yes the machine could be run on battery too.               |                     |                                    
+**->** Yes the machine could be run on battery too.               |                     |                                    
 |10.What kind of objects can be sorted through the machine?
- Marbles and skillets can be sorted conveniently by the machine.|                 |                                                    
+**->** Marbles and skillets can be sorted conveniently by the machine.|                 |                                                    
 ## Information through basic survey and customer interaction and their requirements. 
 | Observation and from Lit.survey                     |      Requirements             |
 |-----------------------------------------------------|-------------------------------|                                                                                   
