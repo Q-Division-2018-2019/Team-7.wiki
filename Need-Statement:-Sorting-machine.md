@@ -16,7 +16,8 @@ Other features like displaying and buzzer beeping once the sorting is done.This 
  The machine can sort approximately 3 to 5 objects within 1  minutes.|              |                                                                     
 |4.How much can it cost for building the sorting machine?  
 The machine can cost approximately about Rs.5000.|                              |                          
-|5.What can be the size of the sorting machine?  |      Identify constraints                         |
+|5.What can be the size of the sorting machine?  
+The machine must be compact in size having approximate dimensions 100*100*50 cm^3.||      Identify constraints                         |
 |6.What is the approximate weight of the  machine? 
 The machine shouldn't cross the weight of 2 kg for its easy handling. |         |                              
 |7.Based on what feature, sorting is done?  
