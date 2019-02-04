@@ -73,11 +73,11 @@ To design a sorting machine which is automatic in function and sorts efficiently
 2. Dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.
 3. Weight should be around 2 kg.
 4. Should sort at least 3 colors of objects.
-5. Should sort at least 3 to 5 objects/items within 5 minutes.
+5. Should sort at least 3 to 5 objects/items within 1 minutes.
 
 ## _Problem definition version 1.2_
 
-To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.Cost of the machine shouldn't exceed Rs.5000 and its dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.It should Weigh around 2 kg.And the machine should sort at least 3 colors of 3 to 5 objects within 5 minutes.
+To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.Cost of the machine shouldn't exceed Rs.5000 and its dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.It should Weigh around 2 kg.And the machine should sort at least 3 colors of 3 to 5 objects within 1 minutes.
 
 ## Establish functions 1.3
 
@@ -89,7 +89,7 @@ To design a sorting machine which is automatic in function and sorts efficiently
 
 ## problem definition version 1.3
 
-To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.Cost of the machine shouldn't exceed Rs.5000 and its dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.It should Weigh around 2 kg.And the machine should sort at least 3 colors of 3 to 5 objects within 5 minutes.The machine should sort the given objects and items perfectly and accurately,it must transfer the marbles from one place to another,the sensors should sense the colors and sizes accurately, it must signal or display after the completion of the process or sorting and the machine must run on a DC source. 
+To design a sorting machine which is automatic in function and sorts efficiently. The machine must work fast, it should be affordable and it should be compact in size.Cost of the machine shouldn't exceed Rs.5000 and its dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.It should Weigh around 2 kg.And the machine should sort at least 3 colors of 3 to 5 objects within 1 minutes.The machine should sort the given objects and items perfectly and accurately,it must transfer the marbles from one place to another,the sensors should sense the colors and sizes accurately, it must signal or display after the completion of the process or sorting and the machine must run on a DC source. 
 
 
 
