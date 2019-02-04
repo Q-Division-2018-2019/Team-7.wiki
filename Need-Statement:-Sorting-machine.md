@@ -12,8 +12,8 @@
  This machine is used in differentiating shuffled objects in the industries which helps in further processing of the product.|               |                                                         
 |2.What others features can be installed?  
 Other features like displaying and buzzer beeping once the sorting is done.This makes the machine more user friendly.| Identify clients' objectives              |   
-|3.How many objects can be sorted within 5 minutes? 
- The machine can sort approximately 3 to 5 objects within  minutes.|              |                                                                     
+|3.How many objects can be sorted within 1 minutes? 
+ The machine can sort approximately 3 to 5 objects within 1  minutes.|              |                                                                     
 |4.How much can it cost for building the sorting machine?  
 The machine can cost approximately about Rs.5000.|                              |                          
 |5.What can be the size of the sorting machine?  |      Identify constraints                         |
