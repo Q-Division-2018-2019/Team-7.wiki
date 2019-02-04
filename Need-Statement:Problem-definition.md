@@ -6,26 +6,34 @@
 1. Dhanya.D.Shanbhag:1774
 1. Sharat.Rayaraddi:1726
 ## Clients and users: Deepa.Betageri.
-|            Questions such as                        |This question helps designer to|
+|            Questions such as                        |This question helps designer to identify|
 |-----------------------------------------------------|-------------------------------|
 |1.How will the sorting machine be helpful? 
-**->** This machine is used in differentiating shuffled objects in the industries which helps in further processing of the product.|               |                                                         
+**->** This machine is used in differentiating shuffled objects in the industries which helps in further processing of the product.|      objective         |                                                         
 |2.What others features can be installed?  
-**->** Other features like displaying and buzzer beeping once the sorting is done.This makes the machine more user friendly.| Identify clients' objectives              |   
+**->** Other features like displaying and buzzer beeping once the sorting is done.This makes the machine more user friendly.|  objectives              |   
 |3.How many objects can be sorted within 1 minutes? 
-**->** The machine can sort approximately 3 to 5 objects within 1  minutes.|              |                                                                     
-|4.How much can it cost for building the sorting machine?  
-**->** The machine can cost approximately about Rs.5000.|                              |                          
-|5.What can be the size of the sorting machine?  
-**->** The machine must be compact in size having approximate dimensions 100.100.50 cm^3.|      Identify constraints                         |
-|6.What is the approximate weight of the  machine? 
-**->** The machine shouldn't cross the weight of 2 kg for its easy handling. |         |                              
-|7.Based on what feature, sorting is done?  
-**->** Sorting is done based on colours,and also on size or shape.|                    | 
-|8.Will there be an indication when sorting is done?
-**->** Yes.There will be an beep indication and also the display of sorted object. |  Identify functions                   |
-|9.Will machine be made to run on battery? 
-**->** Yes the machine could be run on battery too.               |                     |                                    
+**->** The machine can sort approximately 3 to 5 objects within 1  minutes.|  
+|4.Do you want the machine to be automatic or manually operated?
+**-> **  The machine should be automatically operated.          |objective   |                                                                     
+|5.How much can it cost for building the sorting machine?  
+**->** The machine can cost approximately about Rs.5000.|     constraint                         |                          
+|6.What can be the size of the sorting machine?  
+**->** The machine must be compact in size having approximate dimensions 100.100.50 cm^3.|  constraints                         |
+|7.What can be the size of the objects which is to be sorted?
+**->**The objects to be sorted should be approximately 4.4.4 cm^3 in size. |   constraint  |
+|8.What is the approximate weight of the  machine? 
+**->** The machine shouldn't cross the weight of 2 kg for its easy handling. |     constraint    |  
+|9.What can be the weight of the object to be sorted?
+**-> **  The weight of the objects shouldn't exceed 50 grams.  |   constraint    |  
+|10.What number of objects needed to be supplied for sorting?
+**->** There should be limited supply of objects within the range 20-30. | constraints |                       
+|11.Based on what feature, sorting is done?  
+**->** Sorting is done based on colours,and also on size or shape.|     function               | 
+|12.Will there be an indication when sorting is done?
+**->** Yes.There will be an beep indication and also the display of sorted object. |  functions                   |
+|13.Where you want to store the sorted things?
+**->**    There should be storing unit         |           functions          |                                    
 |10.What kind of objects can be sorted through the machine?
 **->** Marbles and skillets can be sorted conveniently by the machine.|                 |                                                    
 ## Information through basic survey and customer interaction and their requirements. 
@@ -86,7 +94,7 @@ To design a automatic sorting machine, which works fast and the machine must be 
 
 1. The machine should sort the items/objects.
 2. Transfer of marble or skillet or item from one place to another.
-3. The sensors or other electronic components must sense the color or size based on the object.
+3. The sensors or other electronic components must sense the colour or size based on the object.
 4. To store the sorted objects in their respective boxes. 
 5. Must signal or display after completion.
 
