@@ -69,7 +69,7 @@ To design a sorting machine which is automatic in function and sorts efficiently
 
 ## 1.3 Identify constraints:
 1. Cost shouldn't exceed Rs.5000.
-2. Dimensions such as length should be less than     feet, width should be less than    feet and height should be less than  feet
+2. Dimensions such as length should be less than 100 cm, width should be less than 100 cm and height should be less than 50 cm.
 3. Weight should be around 2 kg.
 4. Should sort at least 3 colors of objects.
 5. Should sort at least 3 to 5 objects/items within 5 minutes.
