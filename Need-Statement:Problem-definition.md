@@ -15,7 +15,7 @@
 |3.How many objects can be sorted within 1 minutes? 
 **->** The machine can sort approximately 3 to 5 objects within 1  minutes.|  
 |4.Do you want the machine to be automatic or manually operated?
-**-> **  The machine should be automatically operated.          |objective   |                                                                     
+**->**  The machine should be automatically operated.          |objective   |                                                                     
 |5.How much can it cost for building the sorting machine?  
 **->** The machine can cost approximately about Rs.5000.|     constraint                         |                          
 |6.What can be the size of the sorting machine?  
@@ -25,7 +25,7 @@
 |8.What is the approximate weight of the  machine? 
 **->** The machine shouldn't cross the weight of 2 kg for its easy handling. |     constraint    |  
 |9.What can be the weight of the object to be sorted?
-**-> **  The weight of the objects shouldn't exceed 50 grams.  |   constraint    |  
+**->**  The weight of the objects shouldn't exceed 50 grams.  |   constraint    |  
 |10.What number of objects needed to be supplied for sorting?
 **->** There should be limited supply of objects within the range 20-30. | constraints |                       
 |11.Based on what feature, sorting is done?  
@@ -34,7 +34,7 @@
 **->** Yes.There will be an beep indication and also the display of sorted object. |  functions                   |
 |13.Where you want to store the sorted things?
 **->**    There should be storing unit         |           functions          |                                    
-|10.What kind of objects can be sorted through the machine?
+|14.What kind of objects can be sorted through the machine?
 **->** Marbles and skillets can be sorted conveniently by the machine.|                 |                                                    
 ## Information through basic survey and customer interaction and their requirements. 
 | Observation and from Lit.survey                     |      Requirements             |
@@ -47,7 +47,7 @@
 ## List of objectives
 1. Cost efficient
 1. Automatic
-1. Sorting
+1. Sort
 1. Compact
 1. Fast working
 
@@ -55,7 +55,7 @@
 
 ## Priority among various objectives using Pair-wise Comparision chart (PCC)
 
-|     Objectives      |Cost efficient|Automatic   | Sorting    | Compact   | Fast working | Score     |
+|     Objectives      |Cost efficient|Automatic   | Sort       | Compact   | Fast working | Score     |
 |---------------------|--------------|------------|------------|-----------|--------------|-----------|
 | Cost efficient      |    ****      |     0      |    0       |    1      |       0      |    1      |
 | Automatic           |       1      |    ****    |    1       |    1      |       1      |    4      |
@@ -65,7 +65,7 @@
 
 ## Rank of objectives in order of decreasing value of priorities
 1. Automatic
-2. Sorting 
+2. Sort
 3. Fast working
 4. Cost efficient 
 5. Compact
