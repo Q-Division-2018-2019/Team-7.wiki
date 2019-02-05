@@ -73,7 +73,7 @@
 |PRIORITY|OBJECTIVE|
 |--------|---------|
 |1st| Automatic|
-|2nd| Sorting |
+|2nd| Sort |
 |3rd| Fast working|
 |4th| Cost efficient| 
 |5th |Compact|
