@@ -2,12 +2,12 @@
 making a machine which can sort different objects based on the object color, size or shape.
 
 # Pertinent information 
-## introduction
+## Introduction
 Machines are known to be more efficient and accurate than human beings as considered in large scale.Work fatigue on assembly lines can result in reduced performance and brings many challenges in maintaining the quality of the product. Automating many of these tasks may reduce the risk and increases the efficiency of the product. The purpose of the machine is to design and implement which automatically separates products based on their color, shape or size.
 
 To reduce human efforts many types of sorting machines are designed in domestic and industrial scale. A common requirement in the field color and size sorting is that color sensing and identification.
 
-## benefits
+## Benefits
 affordable.
 easy to use.
 speed reliability.
@@ -105,16 +105,32 @@ Four motors are used in the robotic arm. One to control the rotational motion of
 2.  360 rotation servo motors
 3.  battery or AC source 
 4.  chassis
-5.  ardunio nano or mega or uno
+5.  arduino nano or mega or uno
 6.  stepper motors 
 7.  color sensors 
+8.  LDR sensor
+9.  Weight sensor
+10. LED or laser
+11. Touch sensor
+12. Jumper wires
+13.  Other mechanical components.
 
 ## Working Principle
 
 ### DC motor: 
+
+[DC motor principle]
+
+(https://youtu.be/LAtPHANEfQo)
+
 A motor is a electrical machine which coverts electrical energy into mechanical energy.The principle of working of DC motor is based on "whenever a current carrying conductor is placed in a magnetic field it experiences the mechanical force".Various types of DC motor are available based on their sizes and RPM of the motors.
 
 ### ardunio:
+
+[arduino working principle video]
+
+(https://youtu.be/CqrQmQqpHXc)
+
 The ardunio board has a digital input/output pins in which having some are used as PWM outputs, and it has ceramic resonator , an ICSP header, a USB connection,a power jack, a reset button. This contains all the required supports needed for a microcontroller.
 
 ### Servo motors:
@@ -174,4 +190,5 @@ drawback of this machine is the cost of the machine is to high and it is hardly 
 
 8. (https://youtu.be/0lSDWpmyxa8)
 
+9. (https://youtu.be/LAtPHANEfQo)
 
