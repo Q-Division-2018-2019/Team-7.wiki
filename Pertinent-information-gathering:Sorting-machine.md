@@ -140,6 +140,11 @@ Are basically like a normal motor but having a capacity to stop at a particular 
 This are also basically simple motors but this type of motors are capable of rotating at different speeds with high precision, having gears in it makes the motor more accurate and efficient.The torque generated is also high having precise rotation. 
 
 ### color sensor:
+
+[color sensor video]
+
+(https://youtu.be/CPUXxuyd9xw)
+
 This is a type of sensor having a ability to detect the color in the surface,usually in RGB scale.Color is the result of interaction between a light source , an object and observer, most industrial color sensors contain white light emitter and three separate receivers.
 
 ### Battery:
