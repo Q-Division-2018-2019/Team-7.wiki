@@ -6,12 +6,11 @@
  
 |                        Inputs                           |                 Outputs                        | 
 |---------------------------------------------------------|------------------------------------------------|
-|                                                         |                                                |
-|                                                         |                                                |
-|                                                         |                                                |
-|                                                         |                                                |
-
+|       Power Supply                                               |Heat                                                |
+|       Unsorted Marbles                                                  |     Sorted Marbles                                                
+|       Color or size Code                                 | Indication of completion |
 ## Black Box:
+![blackbox](https://user-images.githubusercontent.com/46927252/52664757-de3cb680-2f2f-11e9-9a05-733531503674.jpg)
 
 ### Task 2.3: List of the functions of the system 
 
@@ -27,7 +26,11 @@
 
 ### Task 2.4: complete the morphological chart by exploring the other alternatives means of achieving the functions.
 
-|function|Mean 1|Mean 2|Mean 2|Mean 3|Mean 4|
-|--------|------|------|------|------|------|
-
-  
+|function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|------|------|------|
+| Input Code| Online App|QR-code|table/chart|voice Recognition|
+|Initial Store|cylindrical Container|funnel|one by one by cap-placing|-|
+| Color detection|color Sensor| Photo-electric Sensor|
+|Size detection|LDR sensor|Ultra-sonic sensor|PIR sensor|Camera-Image sensor|
+|Transfer |Robotic arm|conveyor belt|Inclined path| pusher|
+|Indication|LCD display|LED light display|buzzer|Through online message|
