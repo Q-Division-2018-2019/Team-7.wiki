@@ -12,7 +12,7 @@
 |                                                         |                                                |
 
 ## Black Box:
-
+![](https://github.com/Q-Division-2018-2019/Team-7/issues/2#issuecomment-462909850)
 
 ### Task 2.3: List of the functions of the system 
 
