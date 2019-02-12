@@ -45,6 +45,8 @@
 
 # Concept 2
 
+![design2](https://user-images.githubusercontent.com/46927252/52666282-e39c0000-2f33-11e9-9412-8bfc98095628.jpg)
+
 # Concept 3
 
 # Concept 4
