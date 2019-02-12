@@ -12,7 +12,6 @@
 |                                                         |                                                |
 
 ## Black Box:
-![](https://github.com/Q-Division-2018-2019/Team-7/issues/2#issuecomment-462909850)
 
 ### Task 2.3: List of the functions of the system 
 
@@ -23,9 +22,8 @@
 5. Store the sorted items in their respective boxes.
 
 ## The Functional Tree:
-![](![](https://github.com/Q-Division-2018-2019/Team-7/issues/1#issuecomment-462908429))
-## 2.3.2 The glass box representation of the system in terms of the functional blocks:
 
+## 2.3.2 The glass box representation of the system in terms of the functional blocks:
 
 ### Task 2.4: complete the morphological chart by exploring the other alternatives means of achieving the functions.
 
