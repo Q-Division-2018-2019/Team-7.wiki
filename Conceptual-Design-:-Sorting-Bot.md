@@ -23,7 +23,7 @@
 5. Store the sorted items in their respective boxes.
 
 ## The Functional Tree:
-
+![](![](https://github.com/Q-Division-2018-2019/Team-7/issues/1#issuecomment-462908429))
 ## 2.3.2 The glass box representation of the system in terms of the functional blocks:
 
 
