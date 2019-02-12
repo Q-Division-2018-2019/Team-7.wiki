@@ -49,6 +49,7 @@
 
 # Concept 3
 
-![img_20190213_005152287 2](https://user-images.githubusercontent.com/46927252/52666408-3c6b9880-2f34-11e9-95b8-a2aa1edba66a.jpg)
+![concept3](https://user-images.githubusercontent.com/46927252/52666522-85235180-2f34-11e9-8481-a950a05c4836.jpg)
+
 
 # Concept 4
