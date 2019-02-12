@@ -22,6 +22,8 @@
 
 ## The Functional Tree:
 
+![functionaltree](https://user-images.githubusercontent.com/46927252/52665693-2b218c80-2f32-11e9-861b-41323c1c3f31.jpg)
+
 ## 2.3.2 The glass box representation of the system in terms of the functional blocks:
 
 ### Task 2.4: complete the morphological chart by exploring the other alternatives means of achieving the functions.
@@ -34,3 +36,11 @@
 |Size detection|LDR sensor|Ultra-sonic sensor|PIR sensor|Camera-Image sensor|
 |Transfer |Robotic arm|conveyor belt|Inclined path| pusher|
 |Indication|LCD display|LED light display|buzzer|Through online message|
+ 
+# Concept 1
+
+# Concept 2
+
+# Concept 3
+
+# Concept 4
