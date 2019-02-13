@@ -33,8 +33,8 @@
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
 | Input Code| Online App|QR-code|table/chart|voice Recognition|
-|Initial Store|cylindrical Container|funnel|one by one by cap-placing|-|
-| Color detection|color Sensor| Photo-electric Sensor|
+|Initial Store|cylindrical Container|funnel|one by one by cap-placing|----|
+| Color detection|color Sensor| Photo-electric Sensor|----|
 |Size detection|LDR sensor|Ultra-sonic sensor|PIR sensor|Camera-Image sensor|
 |Transfer |Robotic arm|conveyor belt|Inclined path| pusher|
 |Indication|LCD display|LED light display|buzzer|Through online message|
