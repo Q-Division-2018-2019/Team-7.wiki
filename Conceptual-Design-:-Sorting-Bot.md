@@ -22,7 +22,6 @@
 
 ## The Functional Tree:
 
-![functionaltree](https://user-images.githubusercontent.com/46927252/52665693-2b218c80-2f32-11e9-861b-41323c1c3f31.jpg)
 
 ## 2.3.2 The glass box representation of the system in terms of the functional blocks:
 
