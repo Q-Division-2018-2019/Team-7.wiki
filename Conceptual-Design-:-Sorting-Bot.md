@@ -27,18 +27,11 @@
 
 ## 2.3.2 The glass box representation of the system in terms of the functional blocks:
 
-![glass box](https://user-images.githubusercontent.com/46927252/52665861-adaa4c00-2f32-11e9-84b3-82123df2fdcf.jpg)
+![glass box](https://user-images.githubusercontent.com/46927252/52688942-7792b980-2f7e-11e9-88b1-aa9461209e32.png)
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 
-|Function|Mean 1|Mean 2|Mean 3|Mean 4|
-|--------|------|------|------|------|
-| Input Code| Online App|QR-code|table/chart|voice Recognition|
-|Initial Store|cylindrical Container|funnel|one by one by cap-placing|----|
-| Color detection|color Sensor| Photo-electric Sensor|----|----|
-|Size detection|LDR sensor|Ultra-sonic sensor|PIR sensor|Camera-Image sensor|
-|Transfer |Robotic arm|conveyor belt|Inclined path| pusher|
-|Indication|LCD display|LED light display|buzzer|Through online message|
+
  
 # Concept 1
 
