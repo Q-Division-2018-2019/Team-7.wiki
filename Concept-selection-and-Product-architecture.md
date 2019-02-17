@@ -68,6 +68,7 @@
 According to PUGH chart, **Design idea 1** scores the highest and is the best among the 4 designs. So, **Design 1** is selected.
 ## Design Idea 1:
 
+![concept1final](https://user-images.githubusercontent.com/46927252/52918944-0444cb00-3323-11e9-9c38-f9da23e3be2f.jpg)
 
 
 ## Clustering Of the function and sub-functions to create the sub-system list:
