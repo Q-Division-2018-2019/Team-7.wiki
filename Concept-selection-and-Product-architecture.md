@@ -30,7 +30,7 @@
 | |Easy to use|0|                                               |
 | |Use of standard parts|0|                                     |
 | |Cost|3|                                                      |
-| |Portability|3|                                               |
+| |Portability|3|   Design idea 1 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                      |
 | |Fast working|2|                                              |
 |2|Automatic|0|                -                                 |
 | |Easy to use|0|               -                                |
@@ -42,21 +42,29 @@
 | |Easy to use|0|                                               |
 | |Use of standard parts|0|                                     |
 | |Cost|-|                                                      |
-| |Portability|-|                                               |
+| |Portability|-|   Design idea 3 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                      |
 | |Fast working|0|                                              |
 |4|Automatic|-|                                                 |
 | |Easy to use|0|                                               |
 | |Use of standard parts|0|                                     |
 | |Cost|+|                                                      |
-| |Portability|-|                                               |
+| |Portability|-| Design idea 4 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                        |
 | |Fast working|0|                                              |
 
 ## Selection of design
 According to PUGH chart, **Design idea 1** scores the highest and is the best among the 4 designs. So, **Design 1** is selected.
 
-## Function Tree:
+## Clustering Of the function and sub-functions to create the sub system list:
 
 
 
-## Functions and Sub function:
+## Identified Sub-System list:
+
+|SI.no|Sub-System name|
+|-----|---------------|
+|1|Storing unit|
+|2|Input/loading unit|
+|3|Sorting unit|
+|4|Transfer unit|
+|5|indication unit|
 
