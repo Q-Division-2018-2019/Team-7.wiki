@@ -66,6 +66,9 @@
 
 ## Selection of design
 According to PUGH chart, **Design idea 1** scores the highest and is the best among the 4 designs. So, **Design 1** is selected.
+## Design Idea 1:
+
+
 
 ## Clustering Of the function and sub-functions to create the sub-system list:
 
@@ -73,6 +76,7 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 
 ## Components hierarchy:
 
+![whatsapp image 2019-02-18 at 1 23 21 am 1](https://user-images.githubusercontent.com/46927252/52918924-c9db2e00-3322-11e9-8d5d-654a38eb762a.jpeg)
 
 
 ## Identified Sub-System list:
