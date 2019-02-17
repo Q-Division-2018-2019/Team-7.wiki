@@ -69,6 +69,10 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 
 ## Clustering Of the function and sub-functions to create the sub-system list:
 
+![whatsapp image 2019-02-18 at 1 23 21 am](https://user-images.githubusercontent.com/46927252/52918884-68b35a80-3322-11e9-9030-28af79ec46e4.jpeg)
+
+## Components hierarchy:
+
 
 
 ## Identified Sub-System list:
