@@ -113,6 +113,7 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 |Spatial Interaction| 0|1 | 0|0 | 
 
 ### Explanation:
+
 ### Sub System 4
 | |Sub System 1| Sub System 2|Sub System 3|Sub System 5|
 |-|------------|-------------|------------|------------|
@@ -120,6 +121,8 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 |Data Interaction|0 |0 | 0|1 |
 |Material Interaction|0 |0 |0 |1 |
 |Spatial Interaction|0 |0 |0 |0 | 
+
+### Explanation:
 
 ### Sub System 5
 | |Sub System 1| Sub System 2|Sub System 3|Sub System 4|
