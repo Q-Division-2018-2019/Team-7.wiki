@@ -2,12 +2,12 @@
 
 |**Objectives**|
 |--------------|
-|Automatic|
-|Easy to use|
-|Use of standard parts|
-|Cost|3|
-|Portability|
-|Fast working|
+|1. Automatic|
+|2. Easy to use|
+|3. Use of standard parts|
+|4. Cost|
+|5. Portability|
+|6. Fast working|
 
 
 ## Weightage assigned to prioritized objectives
@@ -20,7 +20,8 @@
 |Portability|3|
 |Fast working|2|
 
-## Pugh chart
+## PUGH chart:
+
 |**Objectives**|**Weightage**|**Design idea 1**|**Design idea 2**|**Design idea 3**|**Design idea 4**|
 |----------|---------|-------------|-------------|-------------|-------------|
 |Automatic|7|+|Datum|0|-|
@@ -53,17 +54,15 @@
 |3|Automatic|0|The process in the design idea 2 and design idea 3 is nearly same having the inclined plane has the transfer sector and having single transfer cylindrical container as user input.                                                 |
 | |Easy to use|0|Both the designs just need the input code and input unsorted skillets as the user action and the whole process is its on own giving the indication to the user and making the machine more easy to use.                                                   |
 | |Use of standard parts|0|Both the designs uses basics parts which are easily available in the market.                                      |
-| |Cost|-|The design idea 3 uses photoelectric sensor which is more costlier than a color sensor . hence design idea 3 is 
-not affordable.                                                        |
-| |Portability|-|Design idea 3 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                      |
+| |Cost|-3|The design idea 3 uses photoelectric sensor which is more costlier than a color sensor . hence design idea 3 is not affordable.                                                        |
+| |Portability|-3|Design idea 3 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                      |
 | |Fast working|0|Both the designs can sort equal number of skillets in a given interval of time approximately.                                              |
-|4|Automatic|-|Since the design idea 4 has chart as the input of the user makes it more manual than the design idea 2.                                                 |
+|4|Automatic|-7|Since the design idea 4 has chart as the input of the user makes it more manual than the design idea 2.                                                 |
 | |Easy to use|0|Both the designs just need the input code and input unsorted skillets as the user action and the whole process is its on own giving the indication to the user and making the machine more easy to use.                                               |
 | |Use of standard parts|0|Both the designs uses basics parts which are easily available in the market.                                      |
-| |Cost|-|The design idea 3 uses photoelectric sensor which is more costlier than a color sensor . hence design idea 4 is 
- not affordable.                                                       |
-| |Portability|-| Design idea 4 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                        |
-| |Fast working|+|This Design can sort 4 skillets in a single process since it uses 2 conveyor belts ,which is better than sorting a single skillet in a process of design idea 2 in a given interval of time.                                              |
+| |Cost|-3|The design idea 3 uses photoelectric sensor which is more costlier than a color sensor . hence design idea 4 is not affordable.                                                       |
+| |Portability|-3| Design idea 4 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                        |
+| |Fast working|+2|This Design can sort 4 skillets in a single process since it uses 2 conveyor belts ,which is better than sorting a single skillet in a process of design idea 2 in a given interval of time.                                              |
 
 ## Selection of design
 According to PUGH chart, **Design idea 1** scores the highest and is the best among the 4 designs. So, **Design 1** is selected.
@@ -93,6 +92,7 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 |Spatial Interaction|1 |0 | 0|0 | 
 
 ### Explanation:
+To start the machine initially a input energy must be given from the storing unit to the input unit,and the skillets must be transferred from the the initial storage to the loading unit to continue the further process to sort,the storing unit gives some constraints like limited colors and sizes in the storage to the input unit in which users can access as a code.
 
 ### Sub System 2
 | |Sub System 1| Sub System 3|Sub System 4|Sub System 5|
@@ -103,6 +103,7 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 |Spatial Interaction|0 | 0|0 | 0| 
 
 ### Explanation:
+The input unit sends or gives the data to the storing unit to take the skillets from there to sort into given user color and size,and sends the data to sorting unit that to start sorting based on the users input, and transfers the skillets from the load taken by the robotic arm to the sorting unit to sort the skillet. 
 
 ### Sub System 3
 | |Sub System 1| Sub System 2|Sub System 4|Sub System 5|
@@ -113,6 +114,7 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 |Spatial Interaction| 0|1 | 0|0 | 
 
 ### Explanation:
+The sorting unit gives the data to the transfer unit to start the conveyor belt since the sorting is done and also gives the data to the indication unit to display this color has been sorted,and skillet is moved from sorting sector to the transfer sector to move them into their respective containers,and gives some constraints to the input unit like sorting this many number can be sorted in a given time , more than that cannot be accepted.
 
 ### Sub System 4
 | |Sub System 1| Sub System 2|Sub System 3|Sub System 5|
@@ -123,6 +125,7 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 |Spatial Interaction|0 |0 |0 |0 | 
 
 ### Explanation:
+The transfer unit sends the data that sorted skillet is transferred to the container and it can display the indication and moves the skillets to the indicating unit to store the sorted skillet in their respective containers.
 
 ### Sub System 5
 | |Sub System 1| Sub System 2|Sub System 3|Sub System 4|
@@ -132,3 +135,5 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 |Material Interaction|0 |0 | 0| 0|
 |Spatial Interaction|0 |0 |0 |0 | 
 
+### Explanation:
+The indication unit sends the data to the storing unit that new process can be started ,after completion of one process, also sends the data to the sorting and transfer unit to stop the process when the final storage unit it full.        
