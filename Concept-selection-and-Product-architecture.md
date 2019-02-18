@@ -84,7 +84,7 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 
 |SI.no|Sub-System name|
 |-----|---------------|
-|1|Storing unit|
+|1|Initial Storing unit|
 |2|Input/loading unit|
 |3|Sorting unit|
 |4|Transfer unit|
