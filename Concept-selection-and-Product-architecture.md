@@ -92,7 +92,7 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 
 ## Interactions between the subsystems:
 
-### Sub System 1
+### Sub System 1:
 | |Sub System 2| Sub System 3|Sub System 4|Sub System 5|
 |-|------------|-------------|------------|------------|
 | Energy Interaction|1 |0 |0 | 0|
@@ -103,7 +103,7 @@ According to PUGH chart, **Design idea 1** scores the highest and is the best am
 ### Explanation:
 To start the machine initially a input energy must be given from the storing unit to the input unit,and the skillets must be transferred from the the initial storage to the loading unit to continue the further process to sort,the storing unit gives some constraints like limited colors and sizes in the storage to the input unit in which users can access as a code.
 
-### Sub System 2
+### Sub System 2:
 | |Sub System 1| Sub System 3|Sub System 4|Sub System 5|
 |-|------------|-------------|------------|------------|
 | Energy Interaction|0 |0 |0 |0|
@@ -114,7 +114,7 @@ To start the machine initially a input energy must be given from the storing uni
 ### Explanation:
 The input unit sends or gives the data to the storing unit to take the skillets from there to sort into given user color and size,and sends the data to sorting unit that to start sorting based on the users input, and transfers the skillets from the load taken by the robotic arm to the sorting unit to sort the skillet. 
 
-### Sub System 3
+### Sub System 3:
 | |Sub System 1| Sub System 2|Sub System 4|Sub System 5|
 |-|------------|-------------|------------|------------|
 | Energy Interaction|0 |0 |0 |0 |
@@ -125,7 +125,7 @@ The input unit sends or gives the data to the storing unit to take the skillets 
 ### Explanation:
 The sorting unit gives the data to the transfer unit to start the conveyor belt since the sorting is done and also gives the data to the indication unit to display this color has been sorted,and skillet is moved from sorting sector to the transfer sector to move them into their respective containers,and gives some constraints to the input unit like sorting this many number can be sorted in a given time , more than that cannot be accepted.
 
-### Sub System 4
+### Sub System 4:
 | |Sub System 1| Sub System 2|Sub System 3|Sub System 5|
 |-|------------|-------------|------------|------------|
 | Energy Interaction|0 | 0|0 |0 |
@@ -136,7 +136,7 @@ The sorting unit gives the data to the transfer unit to start the conveyor belt 
 ### Explanation:
 The transfer unit sends the data that sorted skillet is transferred to the container and it can display the indication and moves the skillets to the indicating unit to store the sorted skillet in their respective containers.
 
-### Sub System 5
+### Sub System 5:
 | |Sub System 1| Sub System 2|Sub System 3|Sub System 4|
 |-|------------|-------------|------------|------------|
 | Energy Interaction|0 |0 |0 |0 |
