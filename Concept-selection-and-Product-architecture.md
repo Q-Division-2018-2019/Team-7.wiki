@@ -2,12 +2,13 @@
 
 |**Objectives**|
 |--------------|
-|1. Automatic|
-|2. Easy to use|
-|3. Use of standard parts|
-|4. Cost|
-|5. Portability|
-|6. Fast working|
+|1. Fast working|
+|2. Automatic|
+|3. Easy to use|
+|4. Use of standard parts|
+|5. Cost|
+|6. Portability|
+
 
 
 ## Weightage assigned to prioritized objectives
@@ -24,45 +25,46 @@
 
 |**Objectives**|**Weightage**|**Design idea 1**|**Design idea 2**|**Design idea 3**|**Design idea 4**|
 |----------|---------|-------------|-------------|-------------|-------------|
+|Fast working|8|+|Datum|0|+|
 |Automatic|7|+|Datum|0|-|
 |Easy to use|6|0|Datum|0|0|
 |Use of standard parts|5|0|Datum|0|0|
 |Cost|3|0|Datum|-|-|
 |Portability|3|-|Datum|-|-|
-|Fast working|2|+|Datum|0|+|
-|+ score|  |9|0|0|2|
+|+ score|  |15|0|0|8|
 |- score|  |-3|0|-6|-13|
-|Total|  |6|0|-6|-11|
+|Total|  |12|0|-6|-5|
 
 **The basic concept selected is:Design 1**
 
 ### Justification
 |**Design no.1**|**Objective**|**Score given**|**Justification**|
 |---------------|-------------|---------------|-----------------|
-|1|Automatic|7|This design uses or runs through an app with one click compare to QR-scan makes it more automatic and whole process remains the same.                                                |
+|1|Fast working|8|This Design can sort 2 skillets in a single process which is better than sorting a single skillet in a process in a given interval of time.                                              |
+| |Automatic|7|This design uses or runs through an app with one click compare to QR-scan makes it more automatic and whole process remains the same.                                                |
 | |Easy to use|0|Both the designs just need the input code and input unsorted skillets as the user action and the whole process is its on own giving the indication to the user and making the machine more easy to use.                                                |
 | |Use of standard parts|0|Both the designs uses basics parts which are easily available in the market.                                    |
 | |Cost|3|The design idea 1 uses LDR as the size detector which is very cheap as compared to the camera image sensor.                                                      |
-| |Portability|3|Design idea 1 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                      |
-| |Fast working|2|This Design can sort 2 skillets in a single process which is better than sorting a single skillet in a process in a given interval of time.                                              |
-|2|Automatic|0|                -                                 |
+| |Portability|-3|Design idea 1 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                              |
+| 2 |Fast working|0|                -                              |
+| |Automatic|0|                -                                 |
 | |Easy to use|0|               -                                |
 | |Use of standard parts|0|      -                               |
 | |Cost|0|                     -                                 |
 | |Portability|0|                -                               |
-| |Fast working|0|                -                              |
-|3|Automatic|0|The process in the design idea 2 and design idea 3 is nearly same having the inclined plane has the transfer sector and having single transfer cylindrical container as user input.                                                 |
+| 3  |Fast working|0|Both the designs can sort equal number of skillets in a given interval of time approximately.  |                                            
+| |Automatic|0|The process in the design idea 2 and design idea 3 is nearly same having the inclined plane has the transfer sector and having single transfer cylindrical container as user input.                                                 |
 | |Easy to use|0|Both the designs just need the input code and input unsorted skillets as the user action and the whole process is its on own giving the indication to the user and making the machine more easy to use.                                                   |
 | |Use of standard parts|0|Both the designs uses basics parts which are easily available in the market.                                      |
 | |Cost|-3|The design idea 3 uses photoelectric sensor which is more costlier than a color sensor . hence design idea 3 is not affordable.                                                        |
 | |Portability|-3|Design idea 3 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                      |
-| |Fast working|0|Both the designs can sort equal number of skillets in a given interval of time approximately.                                              |
-|4|Automatic|-7|Since the design idea 4 has chart as the input of the user makes it more manual than the design idea 2.                                                 |
+|4|Fast working|+8|This Design can sort 4 skillets in a single process since it uses 2 conveyor belts ,which is better than sorting a single skillet in a process of design idea 2 in a given interval of time.                                              |
+| |Automatic|-7|Since the design idea 4 has chart as the input of the user makes it more manual than the design idea 2.                                                 |
 | |Easy to use|0|Both the designs just need the input code and input unsorted skillets as the user action and the whole process is its on own giving the indication to the user and making the machine more easy to use.                                               |
 | |Use of standard parts|0|Both the designs uses basics parts which are easily available in the market.                                      |
 | |Cost|-3|The design idea 3 uses photoelectric sensor which is more costlier than a color sensor . hence design idea 4 is not affordable.                                                       |
 | |Portability|-3| Design idea 4 is larger as compared to design idea 2 hence the compactness increases and portability decreases.                                                        |
-| |Fast working|+2|This Design can sort 4 skillets in a single process since it uses 2 conveyor belts ,which is better than sorting a single skillet in a process of design idea 2 in a given interval of time.                                              |
+
 
 ## Selection of design
 According to PUGH chart, **Design idea 1** scores the highest and is the best among the 4 designs. So, **Design 1** is selected.
