@@ -1,4 +1,4 @@
-# Subsystem 1:# Initial storing unit
+# Subsystem 1:Initial storing unit
 
 ## 3D modelling:
 
