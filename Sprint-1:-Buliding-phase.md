@@ -1,10 +1,10 @@
-# Sub system: Initial storing unit
+## Sub system: Initial storing unit
 
-# Fabrication plan:
+## Fabrication plan:
 
-# Indication aspect details:
+## Indication aspect details:
 
-# Program:
+## Program:
 
-# Built subsystem:
+## Built subsystem:
 
