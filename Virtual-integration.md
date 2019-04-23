@@ -1,10 +1,10 @@
-# Assembly of entire system:
+## Assembly of entire system:
 
 
-# Flow chart of entire system:
+## Flow chart of entire system:
 
 
-# Circuit diagram of entire system:
+## Circuit diagram of entire system:
 
 
-# Bill of materials of entire system:
+## Bill of materials of entire system:
