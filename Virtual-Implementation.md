@@ -24,6 +24,7 @@
 
 ## 3D modelling:
 ## Flow chart:
+![ss4](https://user-images.githubusercontent.com/46925422/56631533-4f58c280-6673-11e9-87e3-c9859fbb565e.jpg)
 ## Circuit diagram:
 ## Bill of materials:
 ![Screenshot (61)](https://user-images.githubusercontent.com/46925422/56631349-8da1b200-6672-11e9-93d0-2c9dbd2354a1.png)
