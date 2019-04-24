@@ -27,6 +27,7 @@
 ## Flow chart:
 ![ss4](https://user-images.githubusercontent.com/46925422/56631533-4f58c280-6673-11e9-87e3-c9859fbb565e.jpg)
 ## Circuit diagram:
+![transfer system](https://user-images.githubusercontent.com/46925422/56631637-c7bf8380-6673-11e9-90bc-a327a0cce223.png)
 ## Bill of materials:
 ![Screenshot (61)](https://user-images.githubusercontent.com/46925422/56631349-8da1b200-6672-11e9-93d0-2c9dbd2354a1.png)
 
@@ -36,6 +37,7 @@
 ## Flow chart:
 ![ss5](https://user-images.githubusercontent.com/46925422/56631554-6eefeb00-6673-11e9-8a69-7cb4aa008d5b.jpg)
 ## Circuit diagram:
+
 ## Bill of materials:
 ![Screenshot (63)](https://user-images.githubusercontent.com/46925422/56631398-bf1a7d80-6672-11e9-80d0-2470db6ea0c8.png)
 
