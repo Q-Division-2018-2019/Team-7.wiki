@@ -37,7 +37,7 @@
 ## Flow chart:
 ![ss5](https://user-images.githubusercontent.com/46925422/56631554-6eefeb00-6673-11e9-8a69-7cb4aa008d5b.jpg)
 ## Circuit diagram:
-
+![indication unit](https://user-images.githubusercontent.com/46925422/56631672-f0e01400-6673-11e9-9288-bcf9bb783eee.png)
 ## Bill of materials:
 ![Screenshot (63)](https://user-images.githubusercontent.com/46925422/56631398-bf1a7d80-6672-11e9-80d0-2470db6ea0c8.png)
 
