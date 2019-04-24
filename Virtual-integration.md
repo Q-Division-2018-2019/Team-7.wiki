@@ -6,6 +6,7 @@
 
 
 ## Circuit diagram of entire system:
+![final 1 0](https://user-images.githubusercontent.com/46925422/56634030-0eb27680-667e-11e9-9bf5-3d7afe9f194c.png)
 
 
 ## Bill of materials of entire system:
