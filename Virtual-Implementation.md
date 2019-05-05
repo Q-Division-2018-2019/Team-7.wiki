@@ -24,7 +24,7 @@
 ## Bill of materials:
 ![Screenshot (61)](https://user-images.githubusercontent.com/46925422/56631349-8da1b200-6672-11e9-93d0-2c9dbd2354a1.png)
 
-# Subsystem 3:Indication unit
+# Subsystem 3:Final storing unit
 
 
 
