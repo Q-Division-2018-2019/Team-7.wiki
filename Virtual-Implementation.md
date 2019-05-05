@@ -13,9 +13,11 @@
 
 
 
-# Subsystem 3:Transfer unit
+# Subsystem 2:Transfer unit
 
 ## 3D modelling:
+
+![IMG_20190503_144143889](https://user-images.githubusercontent.com/46927252/57199287-d9b9f400-6f9a-11e9-8b21-a6094cf1cca9.jpg)
 ## Flow chart:
 ![ss4](https://user-images.githubusercontent.com/46925422/56631533-4f58c280-6673-11e9-87e3-c9859fbb565e.jpg)
 ## Circuit diagram:
@@ -23,15 +25,8 @@
 ## Bill of materials:
 ![Screenshot (61)](https://user-images.githubusercontent.com/46925422/56631349-8da1b200-6672-11e9-93d0-2c9dbd2354a1.png)
 
-# Subsystem 4:Indication unit
+# Subsystem 3:Indication unit
 
-## 3D modelling:
-## Flow chart:
-![ss5](https://user-images.githubusercontent.com/46925422/56631554-6eefeb00-6673-11e9-8a69-7cb4aa008d5b.jpg)
-## Circuit diagram:
-![indication unit](https://user-images.githubusercontent.com/46925422/56631672-f0e01400-6673-11e9-9288-bcf9bb783eee.png)
-## Bill of materials:
-![Screenshot (63)](https://user-images.githubusercontent.com/46925422/56631398-bf1a7d80-6672-11e9-80d0-2470db6ea0c8.png)
 
 
 
