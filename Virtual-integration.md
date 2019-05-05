@@ -1,4 +1,5 @@
 ## Assembly of entire system:
+![Screenshot (66)](https://user-images.githubusercontent.com/46927252/57199626-eb9d9600-6f9e-11e9-8c51-cca754521df9.png)
 
 
 ## Flow chart of entire system:
