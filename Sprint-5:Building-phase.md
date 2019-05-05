@@ -1,10 +1,8 @@
-## Sub system: Indication unit
+## Sub system: Final Storage unit
 
 ## Fabrication plan:
 
-## Indication aspect details:
-
-## Program:
+The plastic containers of the defined Size are kept to collect the sorted skillets.
 
 ## Built subsystem:
 
