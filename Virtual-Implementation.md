@@ -1,16 +1,8 @@
-# Subsystem 1:Initial storing unit
+
+# Subsystem 1:Sorting unit
 
 ## 3D modelling:
-## Flow chart:
-![ss1](https://user-images.githubusercontent.com/46925422/56631466-0a349080-6673-11e9-9fe9-e50060edb786.jpg)
 
-## Bill of materials:
-
-![Screenshot (58)](https://user-images.githubusercontent.com/46925422/56631157-b83f3b00-6671-11e9-9892-209986456f07.png)
-
-# Subsystem 2:Sorting unit
-
-## 3D modelling:
 ## Flow chart:
 ![ss3](https://user-images.githubusercontent.com/46925422/56631504-2f290380-6673-11e9-967f-b4688d133747.jpg)
 ## Circuit diagram:
