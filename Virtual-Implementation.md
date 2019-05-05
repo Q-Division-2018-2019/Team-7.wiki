@@ -2,6 +2,7 @@
 # Subsystem 1:Sorting unit
 
 ## 3D modelling:
+![IMG_20190503_144134108_HDR](https://user-images.githubusercontent.com/46927252/57199181-bf334b00-6f99-11e9-961e-504f3888da30.jpg)
 
 ## Flow chart:
 ![ss3](https://user-images.githubusercontent.com/46925422/56631504-2f290380-6673-11e9-967f-b4688d133747.jpg)
