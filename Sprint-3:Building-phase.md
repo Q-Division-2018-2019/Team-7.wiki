@@ -2,7 +2,7 @@
 
 ## Fabrication plan:
 
-In this subsystem we have used 3 servos(180 degrees) which are attached to the acrylic sheet parts ,which are cut through the laser cutting machines by giving them the exact dimensions.We have used a geared acrylic sheet which was made in the inventor file and attached to the robotic arm.The arms where also cut by the machine, the two parallel arms are joined by the nuts and screws to make the arrangement and movement of the robotic arm in Y axis. Similarly the base servo Motor is attached to a circular sheet which is used to move the robotic arm in X axis.
+In this subsystem we have used 3 servos(180 degrees) which are attached to the acrylic sheet parts ,which are cut through the laser cutting machines by giving them the exact dimensions.We have used a geared acrylic sheet which was made in the inventor file and attached to the robotic arm.The arms where also cut by the machine, the two parallel arms are joined by the nuts and screws to make the arrangement and movement of the robotic arm in Y axis. Similarly the base servo Motor is attached to a circular sheet which is used to move the robotic arm in X axis.The subsystem also consist of a initial input of a skillet which is made from the foam sheet having color sensor inside it to detect based on skillet.
 
 ## Interaction aspect details:
 
